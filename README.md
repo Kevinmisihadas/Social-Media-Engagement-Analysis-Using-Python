@@ -117,7 +117,6 @@ The analysis highlights differences in engagement across content categories, pos
 
 - `social_media_engagement_analysis.ipynb` – Jupyter Notebook containing the complete analysis.
 - `social_media_engagement_5000.csv` – Dataset used for the analysis, if included.
-- `social_media_engagement_summary.pdf` – Project summary and key findings.
 
 ## Skills Demonstrated
 
